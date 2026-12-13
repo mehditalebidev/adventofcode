@@ -1,0 +1,5 @@
+bin/
+obj/
+node_modules/
+# Advent of Code asks people not to share their puzzle inputs
+input.txt
